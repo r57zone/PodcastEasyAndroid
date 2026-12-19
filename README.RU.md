@@ -32,7 +32,7 @@
 - Таймер автоматической остановки воспроизведения.
 
 ## Загрузка
->Поддерживается Android 9+.
+>Поддерживается Android 9+
 
 **[Загрузить](https://github.com/r57zone/PodcastEasyAndroid/releases)**
 
