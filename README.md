@@ -34,7 +34,7 @@ An Android app for playing podcasts and books in audio and video formats. Simply
 - Sleep timer to stop playback automatically.
 
 ## Download
->Version for Android 9+.
+>Supports Android 9+.
 
 **[Download](https://github.com/r57zone/PodcastEasyAndroid/releases)**
 
