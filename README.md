@@ -39,24 +39,27 @@ An Android app for playing podcasts and books in audio and video formats. Simply
 **[Download](https://github.com/r57zone/PodcastEasyAndroid/releases)**
 
 ## Transferring Audio and Video to a Smartphone over Wi-Fi
-1. Install the [FTP Server](https://play.google.com/store/apps/details?id=net.xnano.android.ftpserver) app by Banana Studio.
-2. In the app settings, enable anonymous access or create an account with a username and password.
-3. In your router settings, reserve a permanent local IP address for the smartphone (by the device's MAC address).
-4. Create a shortcut on the Windows desktop: right-click -> New -> Shortcut and enter one of the following commands:
+1. Install the app [ShareFiles](https://github.com/r57zone/ShareFilesAndroid) and grant it access to your device's files.
+2. (Recommended) Assign a static local IP address to your smartphone in your router settings. You can do this by reserving an IP address for the device's MAC address.
+3. Open the app and start the FTP server.
+4. Tap the FTP server address in the app to generate a ready-to-use link for creating a Windows shortcut. This allows you to access your smartphone's files directly through Windows File Explorer.
 
-   For anonymous access:
+   You can also create a shortcut manually:
+
+   Right-click on the Windows desktop → **New → Shortcut** and enter one of the following commands.
+
+   **For anonymous access:**
    ```cmd
-   %windir%\explorer.exe ftp://192.168.0.101:3725/Podcasts/
-   ```
+   %windir%\explorer.exe ftp://192.168.0.101:3725/Podcasts/```
 
-   For authenticated access:
+   **For authenticated access::**
    ```cmd
    %windir%\explorer.exe ftp://login:password@192.168.0.101:3725/Podcasts/
    ```
 
-   Replace the IP address, port, username, and password with your own values.
+   Replace the IP address, port, username, and password with the values configured in the app.
 
-5. You can also create an FTP Server widget on the home screen and turn FTP on with one click.
+5. Add the app's widget to your smartphone's home screen for quick access to FTP server controls.
 
 ## Credits
 - [Claude AI](https://claude.ai) – for assistance with development.
